@@ -1,0 +1,9 @@
+Win sound effect
+Author: Listener
+Source: https://opengameart.org/content/win-sound-effect
+Original file: Win sound.wav
+
+License: Creative Commons Zero (CC0) / public domain
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The copy used by Luz was converted to MP3 and normalized for browser playback.
